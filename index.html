@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asteroid Shooter</title>
+    <!-- Google Fonts for a retro feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-container">
+            <div id="score">SCORE: 0</div>
+            <div id="lives"></div>
+        </div>
+        <div id="high-score">HIGH SCORE: 0</div>
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="startModal" class="modal">
+            <h2>ASTEROID SHOOTER</h2>
+            <p>Use [ARROW KEYS] to move.<br>Use [SPACE] to shoot.<br>Avoid the asteroids and UFOs!</p>
+            <p id="startHighScore" style="margin-top: 1rem;">HIGH SCORE: 0</p>
+            <button id="startButton">START GAME</button>
+        </div>
+
+        <div id="gameOverModal" class="modal" style="display: none;">
+            <h2>GAME OVER</h2>
+            <p id="finalScore"></p>
+            <button id="restartButton">RESTART</button>
+        </div>
+    </div>
+</body>
+</html>
+
